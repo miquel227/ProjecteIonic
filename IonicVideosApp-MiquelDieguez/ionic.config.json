@@ -1,0 +1,7 @@
+{
+  "name": "IonicVideosApp-MiquelDieguez",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
